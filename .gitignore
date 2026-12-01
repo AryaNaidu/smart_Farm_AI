@@ -3,8 +3,9 @@ venv/
 .venv/
 __pycache__/
 *.pyc
+*.pyo
 
-# Secrets
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
@@ -31,3 +32,7 @@ farmer_backend/uploads/*
 # OS
 .DS_Store
 Thumbs.db
+
+# Large datasets
+PlantVillage/
+*.zip

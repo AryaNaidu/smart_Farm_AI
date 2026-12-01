@@ -1,17 +1,75 @@
-# smart_farm_ai
+# Smart Farm AI 🌱
 
-A new Flutter project.
+An AI-powered Smart Agriculture and Farmer Information System built using Flutter and FastAPI.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- AI-based plant disease detection using leaf images.
+- Disease symptoms and treatment recommendations.
+- Quantum-inspired feature extraction.
+- Live agricultural market prices using government data.
+- Weather information.
+- Government schemes information.
+- Agricultural marketplace with seed and pesticide retailer links.
+- Farmer-friendly dashboard.
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter and Dart
+- Python and FastAPI
+- TensorFlow / Keras
+- Firebase
+- AGMARKNET / data.gov.in API
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Structure
+
+```text
+smart_farm_ai/
+├── android/
+├── lib/
+├── farmer_backend/
+├── models/
+├── assets/
+├── pubspec.yaml
+└── README.md
+```
+
+## Backend Setup
+
+Activate the Python virtual environment:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Start the backend:
+
+```powershell
+python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000 --app-dir farmer_backend
+```
+
+Backend documentation:
+
+http://127.0.0.1:8000/docs
+
+## Flutter Setup
+
+Install dependencies:
+
+```powershell
+flutter pub get
+```
+
+Run the application:
+
+```powershell
+flutter run
+```
+
+## Developer
+
+Arya Naidu
+
+## Project
+
+Smart Farm AI – Intelligent Agriculture Platform
