@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "963222359845",
+    "project_id": "smart-farm-ai-f8822",
+    "storage_bucket": "smart-farm-ai-f8822.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963222359845:android:2e0f136a9848a936c854cc",
+        "android_client_info": {
+          "package_name": "com.smartfarm.smart_farm_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "963222359845-np61drc209e0vdn1k1cpmdtg7pgp9jv2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRMuG8d_d7yGnqmgSEIP61RoqRQdUhj7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "963222359845-np61drc209e0vdn1k1cpmdtg7pgp9jv2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "963222359845-nvuh132tbman6g6041ps0atrbseurme4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.smartfarm.smartFarmAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
